@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tekstil Atıkları - Sürdürülebilir Moda</title>
+<script src="https://cdn.tailwindcss.com"></script>
+  <script src="main.js"></script>
+<style>
+  .circle-img { border-radius: 9999px; }
+  .hover-scale:hover { transform: scale(1.05); transition: 0.3s; }
+</style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+<!-- Navbar -->
+<header class="fixed top-0 w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-green-700">Tekstil Atıkları</h1>
+    <nav class="space-x-4">
+      <button onclick="scrollToSection('about')" class="hover:text-green-900">Hakkımızda</button>
+      <button onclick="scrollToSection('gallery')" class="hover:text-green-900">Galeri</button>
+      <button onclick="scrollToSection('content')" class="hover:text-green-900">İçerik</button>
+      <button onclick="scrollToSection('grid')" class="hover:text-green-900">Ekibimiz</button>
+      <button onclick="scrollToSection('pricing')" class="hover:text-green-900">Fiyatlandırma</button>
+      <button onclick="scrollToSection('faq')" class="hover:text-green-900">SSS</button>
+      <button onclick="scrollToSection('contact')" class="hover:text-green-900">İletişim</button>
+    </nav>
+  </div>
+</header>
+
+<main class="pt-24 max-w-7xl mx-auto p-6 space-y-16">
+
+  <!-- Hakkımızda -->
+  <section id="about" class="flex flex-col items-center space-y-6">
+    <h2 class="text-3xl font-bold text-green-700 mb-2">Hakkımızda</h2>
+    <p class="text-xl text-blue-700 font-semibold text-center mb-4">"Her yıl 92 milyon ton tekstil atığı oluşuyor. Sürdürülebilir moda ile dünyayı koruyabiliriz."</p>
+    <button onclick="scrollToSection('gallery')" class="bg-gradient-to-r from-green-400 to-blue-500 text-white px-6 py-3 rounded-full shadow-lg font-bold text-lg mb-4 hover:scale-105 transition">Keşfet</button>
+    <img src="https://images.unsplash.com/photo-1581092795360-6cc264c3df5c?auto=format&fit=crop&w=200&q=60" class="w-48 h-48 circle-img shadow"/>
+    <p class="text-gray-700 text-center">Tekstil atıklarını azaltmak, ikinci el modayı teşvik etmek ve sürdürülebilir bir dünya yaratmak için buradayız.</p>
+    <div class="flex gap-4 mt-4">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=200&q=60" class="w-24 h-24 rounded-full shadow"/>
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=200&q=60" class="w-24 h-24 rounded-full shadow"/>
+      <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=200&q=60" class="w-24 h-24 rounded-full shadow"/>
+    </div>
+  </section>
+
+  <!-- Üç Resim Sütunu -->
+  <section id="gallery" class="grid md:grid-cols-3 gap-6">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=60" class="rounded shadow hover-scale"/>
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=60" class="rounded shadow hover-scale"/>
+    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=60" class="rounded shadow hover-scale"/>
+  </section>
+
+  <!-- Dönüşümlü İçerik Bloğu -->
+  <section id="content" class="space-y-16">
+    <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=60" class="md:w-1/2 rounded shadow" alt="Sürdürülebilir Üretim"/>
+      <div class="md:w-1/2">
+        <h3 class="text-2xl font-bold text-blue-700 mb-2">Sürdürülebilir Üretim</h3>
+        <p class="text-gray-700 mb-2">Sürdürülebilir üretim; çevreye duyarlı, etik ve yenilenebilir kaynaklarla yapılan üretimdir. Geri dönüştürülebilir ve doğada çözünebilen malzemeler kullanılır, su ve enerji tüketimi azaltılır, karbon ayak izi minimuma indirilir.</p>
+        <ul class="list-disc pl-5 text-gray-700">
+          <li>Organik pamuk, bambu, geri dönüştürülmüş polyester gibi materyaller tercih edilir.</li>
+          <li>Üretim süreçlerinde kimyasal kullanımına dikkat edilir.</li>
+          <li>Adil çalışma koşulları ve etik standartlar gözetilir.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row-reverse items-center space-y-4 md:space-y-0 md:space-x-8">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=60" class="md:w-1/2 rounded shadow"/>
+      <div class="md:w-1/2">
+        <h3 class="text-2xl font-bold text-blue-700 mb-2">İkinci El Modası</h3>
+        <p class="text-gray-700 mb-2">İkinci el moda; kullanılmayan kıyafetlerin yeniden değerlendirilmesi, takas edilmesi veya bağışlanmasıdır. Hem çevreye hem bütçeye dosttur, tekstil atıklarını azaltır ve döngüsel ekonomiyi destekler.</p>
+        <ul class="list-disc pl-5 text-gray-700">
+          <li>Kıyafetler bağışlanarak ihtiyaç sahiplerine veya geri dönüşüm projelerine yönlendirilir.</li>
+          <li>Vintage ve ikinci el mağazalar sürdürülebilir alışverişin önemli bir parçasıdır.</li>
+          <li>Moda endüstrisinde israfı azaltır, yeni üretim ihtiyacını düşürür.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Duyarlı Izgara -->
+  <section id="grid" class="text-center">
+    <h2 class="text-3xl font-bold text-green-700 mb-4">Ekibimiz</h2>
+    <p class="text-gray-700 mb-6">Yenilikçi ve sürdürülebilir moda için bir aradayız</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="space-y-2">
+        <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&fit=crop&w=200&q=60" class="w-32 h-32 mx-auto circle-img" alt="Kadın Girişimci"/>
+        <h4 class="font-semibold">Zeynep Yılmaz</h4>
+        <p class="text-gray-600">Sosyal Girişimci</p>
+      </div>
+      <div class="space-y-2">
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=60" class="w-32 h-32 mx-auto circle-img" alt="Erkek Bilim İnsanı"/>
+        <h4 class="font-semibold">Dr. Cem Aksoy</h4>
+        <p class="text-gray-600">Çevre Bilimci</p>
+      </div>
+      <div class="space-y-2">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=200&q=60" class="w-32 h-32 mx-auto circle-img" alt="Moda Tasarımcısı"/>
+        <h4 class="font-semibold">Elif Kaya</h4>
+        <p class="text-gray-600">Moda Tasarımcısı</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fiyatlandırma -->
+  <section id="pricing" class="space-y-6 text-center">
+    <h2 class="text-3xl font-bold text-purple-700 mb-4">Fiyatlandırma</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div class="bg-white p-6 rounded shadow hover-scale">
+        <h3 class="text-xl font-semibold mb-2">Bağışçı</h3>
+        <p class="text-gray-700 mb-4">Kıyafet bağışı ile destek olun</p>
+        <p class="text-2xl font-bold text-green-700">Ücretsiz</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow hover-scale">
+        <h3 class="text-xl font-semibold mb-2">Destekçi</h3>
+        <p class="text-gray-700 mb-4">100$ veya daha fazla bağış yapın</p>
+        <p class="text-2xl font-bold text-green-700">100$+</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow hover-scale">
+        <h3 class="text-xl font-semibold mb-2">Premium</h3>
+        <p class="text-gray-700 mb-4">Kurumsal veya toplu bağış seçenekleri</p>
+        <p class="text-2xl font-bold text-green-700">Özel</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section id="faq" class="space-y-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-blue-700 text-center mb-4">Sıkça Sorulan Sorular</h2>
+    <div class="space-y-4">
+      <div class="bg-white p-4 rounded shadow hover-scale">
+        <h3 class="font-semibold">Kıyafetimi bağışladığımda ne oluyor?</h3>
+        <p class="text-gray-700">Kıyafetler geri dönüşüm projelerine veya ihtiyaç sahiplerine yönlendirilir.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow hover-scale">
+        <h3 class="font-semibold">Bağışlar nereye gidiyor?</h3>
+        <p class="text-gray-700">Bağışlar tekstil atıkları projeleri ve sürdürülebilir moda için kullanılır.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow hover-scale">
+        <h3 class="font-semibold">Fotoğraf yükleyip kombin önerisi alabilir miyim?</h3>
+        <p class="text-gray-700">Evet, yüklediğiniz kıyafete uygun Pinterest benzeri görseller sunulacak.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim -->
+  <section id="contact" class="space-y-6">
+    <h2 class="text-3xl font-bold text-green-700 text-center mb-4">Bizimle İletişime Geçin</h2>
+    <p class="text-gray-700 text-center mb-4">Sorularınız veya önerileriniz için bize ulaşabilirsiniz.</p>
+    <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+      <form class="space-y-4">
+        <input type="text" placeholder="İsim" class="w-full p-2 border rounded"/>
+        <input type="email" placeholder="Email" class="w-full p-2 border rounded"/>
+        <textarea placeholder="Mesajınız" class="w-full p-2 border rounded"></textarea>
+        <button class="w-full bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Gönder</button>
+      </form>
+      <div>
+        <iframe class="w-full h-64 rounded shadow" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12093.2345!2d28.9784!3d41.0082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14caba12345abcd:0x12345abcd!2sIstanbul!5e0!3m2!1str!2str!4v1599999999999!5m2!1str!2str" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+  <!-- Tekstil Atıkları ve Doğaya Zararları -->
+  <section id="impact" class="space-y-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-red-700 text-center mb-4">Tekstil Atıkları ve Doğaya Zararları</h2>
+    <div class="bg-white p-6 rounded shadow">
+      <ul class="list-disc pl-5 text-gray-700 space-y-2">
+        <li>Dünyada her yıl yaklaşık <strong>92 milyon ton</strong> tekstil atığı oluşuyor. Bu atıkların büyük kısmı Asya, Avrupa ve Amerika'da ortaya çıkıyor.</li>
+        <li>Türkiye'de ise yılda yaklaşık <strong>350 bin ton</strong> tekstil atığı oluştuğu tahmin ediliyor.</li>
+        <li>Sentetik kumaşlar mikroplastik salınımına neden olarak su kaynaklarını ve denizleri kirletiyor.</li>
+        <li>Tekstil üretimi; su, enerji ve kimyasal kullanımında yüksek kaynak tüketimine yol açıyor.</li>
+        <li>Yanlış atık yönetimi, toprağın ve havanın kirlenmesine sebep oluyor.</li>
+        <li>Sürdürülebilir moda ve geri dönüşüm, bu zararları azaltmanın en etkili yoludur.</li>
+      </ul>
+      <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" class="w-full rounded mt-6 shadow" alt="Tekstil Atıkları"/>
+    </div>
+      <!-- Kombin Önerileri Bölümü -->
+      <section id="kombin-onerileri" class="my-16">
+        <h2 class="text-3xl font-bold text-green-700 text-center mb-4">Dolabındaki Kıyafetlerle Kombin Önerisi Al</h2>
+        <div class="bg-white p-6 rounded shadow flex flex-col md:flex-row items-center gap-8">
+          <div class="flex-1">
+            <p class="text-gray-700 mb-4">Dolabındaki kıyafetlerin fotoğraflarını yükle, sana özel kombin önerileri al!</p>
+            <form id="wardrobeForm" class="space-y-4">
+              <input type="file" id="wardrobePhotos" name="wardrobePhotos" multiple accept="image/*" class="block w-full text-gray-700" />
+              <button type="button" onclick="suggestCombinations()" class="bg-green-600 text-white px-6 py-2 rounded shadow hover:bg-green-700 transition">Kombin Önerisi Al</button>
+            </form>
+          </div>
+          <div class="flex-1">
+            <div id="combinationSuggestions" class="bg-gray-50 p-4 rounded shadow min-h-[120px]">
+              <p class="text-gray-500">Kombin önerileri burada görünecek.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+  </section>
+
+<!-- Footer -->
+<footer class="text-center text-gray-600 p-6 mt-6 bg-white shadow">
+  © 2025 Tekstil Atıkları | <a href="mailto:info@tekstil.com" class="text-green-700 hover:underline">info@tekstil.com</a>
+</footer>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
